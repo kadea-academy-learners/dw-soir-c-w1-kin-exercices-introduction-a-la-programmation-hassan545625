@@ -131,19 +131,20 @@ https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/con
 
 **Question :** Pourquoi FizzBuzz est-il célèbre dans les entretiens d'embauche de développeurs ?
 
-**Ma réponse (avec mes mots, 3 à 5 lignes) :**
+**Ma réponse (avec mes mots, 3 à 5 lignes) :**FizzBuzz est un exercice très simple, mais il sert à trier rapidement les candidats. Quelqu'un qui connait les bases de la programmation le résout en quelque minutes. Quelqu'un qui ne sait pas coder ou qui bloque sur les conditions ne le résout pas. Ces avantages sont: Il teste la logique, il est rapide, il révèle les pièeges. Cette methode de donner aux candidats ces épreuve c'etait aux années 2000 des candidats n'arrive pas a traiter certain logique des programmes ce pour cela les developpeurs senior l'ont approuve comme une teste pour etre embauche.
 
 ...
 
 **Mon test dans la console :**
 
 ```js
-// colle ici le test que tu as exécuté et le résultat obtenu
+console.log(testerFizzBuzz(15));      // Résultat obtenu : MaleWewa
+console.log(testerFizzBuzz(3));      // Résultat obtenu : Malewa
 ```
 
 **Source :** 
 
-**IA utilisée ? (prompt + vérification sur MDN) :** non
+**IA utilisée ? (prompt + vérification sur MDN) :** Oui, je l'ai demande pourquoi FizzBuzz est-il important dans l'entretiens d'embauche.
 
 ## M2 — Le distributeur automatique (DAB)
 

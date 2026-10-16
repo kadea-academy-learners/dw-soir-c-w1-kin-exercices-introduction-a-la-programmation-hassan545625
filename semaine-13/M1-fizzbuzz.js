@@ -19,5 +19,15 @@ Pourquoi FizzBuzz est-il célèbre dans les entretiens d'embauche de développeu
 // ===== FIN ÉNONCÉ =====
 
 // ✍️ Ton code ici 👇 (règles : const/let, ===, gabarits littéraux, fonctions fléchées, camelCase)
-
+for (let nombre = 1; nombre <=30; nombre++ ) {
+    if (nombre % 15 === 0) {
+        console.log("MalewaWewa");
+    }else if (nombre % 3 === 0) {
+        console.log("Malewa");
+    }else if (nombre % 5 === 0) {
+        console.log("Wewa");
+    }else {
+        console.log(nombre);
+    }
+}
 
