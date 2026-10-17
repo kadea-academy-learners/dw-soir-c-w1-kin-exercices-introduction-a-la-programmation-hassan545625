@@ -150,19 +150,21 @@ console.log(testerFizzBuzz(3));      // Résultat obtenu : Malewa
 
 **Question :** Comment afficher 75000 sous la forme 75 000 avec toLocaleString() ?
 
-**Ma réponse (avec mes mots, 3 à 5 lignes) :**
+**Ma réponse (avec mes mots, 3 à 5 lignes) :**POUr afficher 75000 sous la forme 75 000 avec toLocaleString il faut faire console.log((75000).toLocaliseString('fr-FR'));. Le nombre doit etre entre parenthèse pour pouvoir appeler une méthode dessus. .toLocaliseString('fr-FR') c'est la méthode formate le nombre semon les règles de la langue francaise ('fr-FR). Sans le fr-FR, le séparateur peut etre différent selon le navigateur ou la machine (virgule, point, espace fine insécable).
 
 ...
 
 **Mon test dans la console :**
 
 ```js
-// colle ici le test que tu as exécuté et le résultat obtenu
+console.log((75000).toLocaleString('fr-FR'));       // Résultat obtenu : 75 000
 ```
 
-**Source :** 
+**Source :** Number.prototype.toLocaleString() - JavaScript | MDN
 
-**IA utilisée ? (prompt + vérification sur MDN) :** non
+https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number/toLocaleString
+
+**IA utilisée ? (prompt + vérification sur MDN) :** Oui, je l'ai demande comment mettre de l'espacement dans le montant comme 75000.
 
 ## M3 — Le détecteur de champs vides (Truthy / Falsy)
 
