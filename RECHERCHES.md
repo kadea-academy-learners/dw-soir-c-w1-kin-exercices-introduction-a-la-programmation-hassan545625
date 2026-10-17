@@ -190,19 +190,22 @@ https://developer.mozilla.org/en-US/docs/Glossary/Falsy
 
 **Question :** Que fait l'opérateur ?? (coalescence des nuls) et en quoi est-il différent de || ?
 
-**Ma réponse (avec mes mots, 3 à 5 lignes) :**
+**Ma réponse (avec mes mots, 3 à 5 lignes) :**?? renvoie la valeur de gauche. sauf si elle vaut null ou undefined. Dans ce cas, il renvoie la valeur de droite. C'est une valeur par défaut, mais seulement pour l'absence de valeur.
 
 ...
 
 **Mon test dans la console :**
 
 ```js
-// colle ici le test que tu as exécuté et le résultat obtenu
+console.log(0 || 5);    // Résultat obtenu : ...
+console.log(0 ?? 5);    // Résultat obtenu : ...
 ```
 
-**Source :** 
+**Source :** Opérateur de fusion nul (??) - JavaScript | MDN
 
-**IA utilisée ? (prompt + vérification sur MDN) :** non
+https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Nullish_coalescing
+
+**IA utilisée ? (prompt + vérification sur MDN) :** Oui, je l'ai demande quel est l'utilisation de l'operateur ?? .
 
 ## M5 — La vitre teintée (portée de bloc)
 
