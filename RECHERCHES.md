@@ -170,19 +170,21 @@ https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects
 
 **Question :** Quelle est la liste complète des valeurs falsy en JavaScript ? (Indice : il y en a plus que dans cet exercice.)
 
-**Ma réponse (avec mes mots, 3 à 5 lignes) :**
+**Ma réponse (avec mes mots, 3 à 5 lignes) :** La liste complétes des valeurs falsy en JavaScript sont : false, 0, '', null, underfined et NaN
 
 ...
 
-**Mon test dans la console :**
+**Mon test dans la console :** 
 
 ```js
-// colle ici le test que tu as exécuté et le résultat obtenu
+console.log(Boolean(''), Boolean(0), Boolean(NaN));     // false false false
 ```
 
-**Source :** 
+**Source :** Falsy - Glossaire | MDN
 
-**IA utilisée ? (prompt + vérification sur MDN) :** non
+https://developer.mozilla.org/en-US/docs/Glossary/Falsy
+
+**IA utilisée ? (prompt + vérification sur MDN) :** Oui, je l'ai demande ce quoi falsy sur JavaScript.
 
 ## M4 — Le score par défaut : || contre ??
 
