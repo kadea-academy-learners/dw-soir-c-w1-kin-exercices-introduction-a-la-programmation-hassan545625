@@ -211,19 +211,27 @@ https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Null
 
 **Question :** Pourquoi var est-il banni du code moderne ? Cherche ce que sont la portée de fonction et le « hoisting ».
 
-**Ma réponse (avec mes mots, 3 à 5 lignes) :**
+**Ma réponse (avec mes mots, 3 à 5 lignes) :** var a une portée de fonction (ou globale si elle est hors fonction). Elle ne s'arrete pas aux accolades d'un if ou d'une boucle. 
+let et const ont une portée de bloc: elles restent  dans les accolades oû elles sont déclarées.
 
 ...
 
 **Mon test dans la console :**
 
 ```js
-// colle ici le test que tu as exécuté et le résultat obtenu
+console.log(pays);         // ce que caffiche ?
+var pays = 'pays';
+if (true) {
+  var ville = 'kinshasa';
+}
+console.log(ville);    // et ici?
 ```
 
-**Source :** 
+**Source :** var - JavaScript | MDN
 
-**IA utilisée ? (prompt + vérification sur MDN) :** non
+https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/var
+
+**IA utilisée ? (prompt + vérification sur MDN) :** Oui, Je l'ai demande pourquoi var a été banni.
 
 ## M6 — Le détective du return
 

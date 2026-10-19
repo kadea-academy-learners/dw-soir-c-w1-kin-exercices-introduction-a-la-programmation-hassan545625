@@ -36,17 +36,19 @@ Pourquoi var est-il banni du code moderne ? Cherche ce que sont la portée de fo
 // ✍️ Ton code ici 👇 (règles : const/let, ===, gabarits littéraux, fonctions fléchées, camelCase)
 
 // Mes prédictions (avant d'exécuter) :
-//
-
+//Ligne 44 : console.log(ville) avec lui il y'aura pas de problème mais le retour viendra à la console.log(commune)
+//Ligne 46 : console.log(commune) JavScript reconnait commune comme une paramettre pas une condition dans 'if'
+//Ligne 52 :
+//Ligne 53 :
 const ville = 'Kinshasa';
+const commune = 'Gombe';
 if (true) {
-  const commune = 'Gombe';
   console.log(ville);
 }
 console.log(commune);
 
+const secret = 'pondu';
 const afficher = () => {
-  const secret = 'pondu';
   return secret;
 };
 console.log(afficher());
