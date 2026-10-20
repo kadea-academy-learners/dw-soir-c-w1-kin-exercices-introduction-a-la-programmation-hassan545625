@@ -237,19 +237,25 @@ https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/var
 
 **Question :** Le troisième bug vient de l'« insertion automatique de point-virgule » (ASI). Explique ce mécanisme en 3 lignes.
 
-**Ma réponse (avec mes mots, 3 à 5 lignes) :**
+**Ma réponse (avec mes mots, 3 à 5 lignes) :** ASI: veut dire Insertion automatique de point-virgule. En JavaScript n'existe pas toujour le ; à la fin d'une instruction : s'il manque, le moteur en ajoute un lui-même, en général à la fin de la ligne. Cette règle sert à éviter des erreurs quand on oubliele ;, mais elle peut aussi changer le sens du code 
 
 ...
 
 **Mon test dans la console :**
 
 ```js
-// colle ici le test que tu as exécuté et le résultat obtenu
+ function donnerNombre() {
+  return
+    42;
+ }
+ console.log(donnerNombre());
 ```
 
-**Source :** 
+**Source :** return - JavaScript | MDN
 
-**IA utilisée ? (prompt + vérification sur MDN) :** non
+https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/return
+
+**IA utilisée ? (prompt + vérification sur MDN) :** Oui, je l'ai demande ce quoi une détective return.
 
 ## M7 — La tirelire numérique
 
