@@ -21,3 +21,17 @@ Cite tous les opérateurs d'affectation composée (+=, -=…) et donne un exempl
 // ✍️ Ton code ici 👇 (règles : const/let, ===, gabarits littéraux, fonctions fléchées, camelCase)
 
 
+let economies = 0;
+
+for (let jour = 1; jour <= 5; jour++) {
+  economies += 500;
+
+  if (jour % 2 === 0) {
+    economies += 100;
+    console.log(`Jour ${jour} : ${economies} FC (prime !)`);
+  } else {
+    console.log(`Jour ${jour} : ${economies} FC`);
+  }
+}
+
+console.log(`Total final : ${economies} FC`);
